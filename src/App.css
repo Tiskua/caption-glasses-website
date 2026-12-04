@@ -1,0 +1,49 @@
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+:root {
+  --bg: #fafafc;
+  --surfaces: #18181d;
+  --accent: #ce2469;
+  --text: #f4f4f5;
+  --muted-text: #92929d;
+  --csh-purple: #b0197e;
+  --csh-pink: #e11c52;
+  font-family: brandon-grotesque, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: black;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.content-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 100px 50px;
+  justify-content: center;
+
+  opacity: 0;
+  transform: translateY(100px);
+  transition:
+    opacity 0.5s ease-out,
+    transform 0.5s ease-out;
+}

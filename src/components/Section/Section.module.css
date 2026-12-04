@@ -1,0 +1,62 @@
+.section {
+  position: relative;
+  padding-block: var(--space-2xl);
+}
+
+.animated {
+  opacity: 0;
+  transform: translateY(24px);
+
+  transition:
+    opacity var(--transition-section),
+    transform var(--transition-section);
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.bordered {
+  border-bottom: 2px solid var(--color-border);
+}
+
+.corner {
+  position: absolute;
+
+  font-family: var(--font-mono);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1;
+
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}
+
+.topLeft {
+  top: 0;
+  left: 0;
+}
+
+.topRight {
+  top: 0;
+  right: 0;
+}
+
+.bottomLeft {
+  bottom: 0;
+  left: 0;
+}
+
+.bottomRight {
+  bottom: 0;
+  right: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

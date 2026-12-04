@@ -1,0 +1,146 @@
+.banner {
+  --cut-size: 45px;
+  --pixel-size: 24px;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  box-sizing: border-box;
+  padding: 25px 35px;
+  color: white;
+  width: 100%;
+
+  background: linear-gradient(120deg, #d52e70, #c92f80);
+
+  clip-path: polygon(
+    var(--cut-size) 0,
+    100% 0,
+    100% calc(100% - var(--cut-size)),
+    calc(100% - var(--cut-size)) 100%,
+    0 100%,
+    0 var(--cut-size)
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.bars {
+  font-size: 26px;
+  font-style: italic;
+  letter-spacing: 2px;
+}
+
+.banner h2 {
+  font-size: clamp(32px, 5vw, 58px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+
+  margin: 20px 0 30px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+
+  background: white;
+  color: #171717;
+
+  padding: 12px 18px;
+  border-radius: 18px;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-shadow: 0 4px 8px #00000015;
+  transition:
+    background 200ms,
+    transform 200ms;
+}
+
+.button:hover {
+  background: #f0f0f0;
+  transform: translateY(-3px);
+}
+
+.button svg {
+  font-size: 18px;
+  transition: transform 200ms;
+}
+
+.button:hover svg {
+  transform: translateX(4px);
+}
+
+.pixels {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.pixels span {
+  position: absolute;
+
+  width: var(--pixel-size);
+  height: var(--pixel-size);
+
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.pixels span:nth-child(1) {
+  right: 0;
+  bottom: 55%;
+}
+
+.pixels span:nth-child(2) {
+  right: 36px;
+  bottom: calc(55% - 36px);
+}
+
+.pixels span:nth-child(3) {
+  right: 0;
+  bottom: 25%;
+}
+
+.pixels span:nth-child(4) {
+  right: 72px;
+  bottom: 25%;
+}
+
+.pixels span:nth-child(5) {
+  right: 108px;
+  bottom: calc(25% - 36px);
+}
+
+.pixels span:nth-child(6) {
+  right: 180px;
+  bottom: 10px;
+}
+
+.pixels span:nth-child(7) {
+  right: 108px;
+  bottom: -26px;
+}
+
+.pixels span:nth-child(8) {
+  right: -18px;
+  bottom: 0;
+}

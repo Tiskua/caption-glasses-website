@@ -1,0 +1,542 @@
+/* =========================
+   Hero
+   ========================= */
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 30px;
+
+  padding: 50px;
+  margin-bottom: 10vh;
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+
+  min-width: 0;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-family: var(--font-mono, monospace);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.threeBars {
+  color: var(--csh-pink);
+}
+
+.heroTitle {
+  margin: 0;
+
+  font-size: clamp(3rem, 6.5vw, 6.25rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.heroTitle span {
+  color: var(--csh-purple);
+}
+
+.heroDescription {
+  max-width: 55ch;
+
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.6;
+  color: var(--muted-text);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-top: 24px;
+}
+
+/* 3D model */
+
+.heroPreview {
+  position: relative;
+
+  width: 100%;
+  height: clamp(300px, 40vw, 500px);
+  min-width: 0;
+
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.heroPreview > div {
+  position: absolute !important;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+}
+
+.heroPreview canvas {
+  position: relative !important;
+
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================
+   How it works
+   ========================= */
+
+.processSection {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  --corner-inset: 0px;
+  --corner-size: 40px;
+}
+
+.processAccent {
+  position: absolute;
+  top: 40px;
+  right: 15%;
+
+  pointer-events: none;
+}
+
+.stepsGrid {
+  --step-gap: clamp(24px, 5vw, 80px);
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--step-gap);
+
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+}
+
+.step {
+  position: relative;
+  display: flex;
+  min-width: 0;
+}
+
+.step > * {
+  flex: 1;
+}
+
+/* Arrow line */
+
+.step:not(:last-child)::after {
+  content: "";
+
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 8px);
+
+  width: calc(var(--step-gap) - 16px);
+  height: 2px;
+
+  background: var(--csh-pink);
+
+  transform: translateY(-50%);
+}
+
+/* Arrow head */
+
+.step:not(:last-child)::before {
+  content: "";
+
+  position: absolute;
+  top: 50%;
+  left: calc(100% + var(--step-gap) - 8px);
+
+  width: 8px;
+  height: 8px;
+
+  border-top: 2px solid var(--csh-pink);
+  border-right: 2px solid var(--csh-pink);
+
+  transform: translate(-100%, -50%) rotate(45deg);
+}
+
+/* =========================
+   Why it matters
+   ========================= */
+
+.whySection {
+  position: relative;
+}
+
+.whyLayout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 40px;
+}
+
+.whyContent {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 0.9;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+
+  clip-path: polygon(53% 0%, 100% 0%, 100% 80%, 85% 100%, 20% 100%, 0% 75%);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transform: translate(15%, 0%) scale(1.2);
+}
+
+.outline {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+
+  overflow: visible;
+  pointer-events: none;
+}
+
+.outline polyline {
+  fill: none;
+  stroke: #ed0875;
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+}
+
+.whyAccent {
+  position: absolute;
+  bottom: 0;
+  left: 100px;
+
+  pointer-events: none;
+}
+
+/* =========================
+   Interactive Demo
+   ========================= */
+
+:global(#demo-section) {
+  margin: 100px 0 20px;
+}
+
+.demoDisclaimer {
+  margin: 10px;
+  font-style: italic;
+}
+
+/* =========================
+   Team
+   ========================= */
+
+.teamSection {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.teamLink {
+  align-self: flex-start;
+
+  font-weight: 600;
+  color: var(--csh-pink);
+  text-decoration: none;
+}
+
+.teamLink:hover {
+  text-decoration: underline;
+}
+
+/* CTA Card */
+
+.team_cta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+
+  padding: 35px;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  background-color: var(--csh-pink);
+  color: white;
+  text-decoration: none;
+
+  clip-path: polygon(
+    25px 0,
+    100% 0,
+    100% calc(100% - 25px),
+    calc(100% - 25px) 100%,
+    0 100%,
+    0 25px
+  );
+
+  transition: background-color 0.2s ease;
+}
+
+.team_cta_label {
+  font-family: monospace;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.team_cta_content h3 {
+  font-size: clamp(32px, 4vw, 60px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  margin: 0 0 15px;
+}
+
+.team_cta_content p {
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0;
+  max-width: 250px;
+}
+
+.team_cta_button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  background-color: white;
+  color: var(--csh-pink);
+
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.team_cta_button svg {
+  font-size: 20px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.team_cta:hover .team_cta_button svg {
+  transform: translate(3px, -3px);
+}
+
+.team_cta:hover {
+  background-color: var(--csh-purple);
+}
+
+.cta_corner_top,
+.cta_corner_bottom {
+  position: absolute;
+  font-family: monospace;
+  font-size: 25px;
+  font-weight: 300;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.cta_corner_top {
+  top: 15px;
+  left: 20px;
+}
+
+.cta_corner_bottom {
+  bottom: 15px;
+  right: 20px;
+}
+
+.team_cta::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  width: 100px;
+  height: 100px;
+
+  background-image: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.15) 25%,
+    transparent 25%,
+    transparent 75%,
+    rgba(255, 255, 255, 0.15) 75%
+  );
+
+  background-size: 15px 15px;
+  pointer-events: none;
+}
+
+/* =========================
+   Development
+   ========================= */
+
+.developmentSection {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 30px;
+}
+
+.developmentSection > * {
+  min-width: 0;
+}
+
+/* =========================
+   Technology
+   ========================= */
+
+.technology {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.technologyGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.technologyItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+
+  padding: var(--space-lg);
+  border-left: 2px solid var(--color-accent);
+}
+
+.technologyItem h3 {
+  font-size: var(--font-size-lg);
+}
+
+.technologyItem p {
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* =========================
+   Responsive
+   ========================= */
+
+@media (max-width: 1000px) {
+  .stepsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .step::before,
+  .step::after {
+    display: none;
+  }
+
+  .processAccent {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .teamGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .team_cta {
+    grid-column: 1 / -1;
+    min-height: 250px;
+  }
+}
+
+@media (max-width: 800px) {
+  .hero,
+  .whyLayout,
+  .developmentSection {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 30px 20px;
+    margin-bottom: 30px;
+  }
+
+  .heroPreview {
+    height: 350px;
+  }
+
+  .whyImage {
+    aspect-ratio: 16 / 10;
+    max-height: 400px;
+  }
+
+  .whyAccent {
+    display: none;
+  }
+
+  .teamGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .stepsGrid,
+  .benefitsGrid,
+  .teamGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroPreview {
+    height: 260px;
+  }
+
+  .whyImage {
+    clip-path: none;
+  }
+
+  .team_cta {
+    padding: 30px;
+  }
+}

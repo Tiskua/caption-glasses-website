@@ -1,0 +1,13 @@
+.container {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 10px;
+}
+
+.bar {
+  width: 13px;
+  height: 35px;
+  background-color: var(--csh-pink);
+  transform: skewX(-35deg);
+}

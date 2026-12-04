@@ -1,0 +1,36 @@
+.markers {
+  position: absolute;
+  inset: var(--corner-inset, 20px);
+
+  pointer-events: none;
+
+  color: var(--csh-pink);
+  font-family: var(--font-mono, monospace);
+  font-size: var(--corner-size, 32px);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.markers span {
+  position: absolute;
+}
+
+.topLeft {
+  top: 0;
+  left: 0;
+}
+
+.topRight {
+  top: 0;
+  right: 0;
+}
+
+.bottomLeft {
+  bottom: 0;
+  left: 0;
+}
+
+.bottomRight {
+  bottom: 0;
+  right: 0;
+}

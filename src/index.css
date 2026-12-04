@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #fafafd;
+
+  background-image:
+    linear-gradient(to right, #ededf0 1px, transparent 1px),
+    linear-gradient(to bottom, #ededf0 1px, transparent 1px);
+
+  background-size: 35px 35px;
+}

@@ -1,0 +1,46 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.center {
+  align-items: center;
+  text-align: center;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+
+  font-family: var(--font-mono);
+  font-size: var(--section-label-size, 0.85rem);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.bars {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.title {
+  font-size: var(--section-title-size, var(--font-size-heading));
+
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.description {
+  max-width: var(--section-description-width, 65ch);
+  font-size: var(--section-description-size, 1rem);
+  line-height: 1.6;
+  color: var(--muted-text);
+}
