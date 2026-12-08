@@ -8,7 +8,7 @@
 
   background: var(--color-surface, white);
   border: 1px solid var(--color-border, #bdbdbd);
-  border-radius: var(--card-radius, 20px);
+  border-radius: var(--card-radius, 4px);
 
   text-align: center;
 
@@ -61,5 +61,76 @@
 
   .card:hover {
     transform: none;
+  }
+}
+
+/* Leadership card */
+
+.leadCard {
+  flex-direction: row;
+  text-align: left;
+  padding: 16px;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+.leadCard .image {
+  width: 35%;
+  flex-shrink: 0;
+  aspect-ratio: 3 / 4;
+  align-self: stretch;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.leadCard .content {
+  flex: 1;
+  min-width: 0;
+
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 12px 0;
+  gap: 12px;
+}
+
+.leadCard .name {
+  font-size: 1.6rem;
+}
+
+.leadCard .role {
+  order: -1;
+
+  font-family: monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+
+  color: var(--csh-pink);
+}
+
+.description {
+  margin: 0;
+
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--muted-text);
+}
+
+@media (max-width: 600px) {
+  .leadCard {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .leadCard .image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+  }
+
+  .leadCard .content {
+    padding: 12px;
   }
 }

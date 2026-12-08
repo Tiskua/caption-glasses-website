@@ -1,3 +1,5 @@
+import imagine2025 from "../assets/imagine2025.jpg";
+import imagine2026 from "../assets/imagine2026.jpg";
 import imagine from "../assets/imagineRIT.png";
 import opensauce from "../assets/open_sauce.jpg";
 
@@ -7,7 +9,7 @@ import FeaturedEvent from "../components/EventCard/FeaturedEvent";
 import Section from "../components/Section/Section";
 import SectionHeader from "../components/Section/SectionHeader";
 
-import styles from "../styles/EventsPage.module.css";
+import styles from "../styles/pages/EventsPage.module.css";
 
 const pastEvents = [
   {
@@ -23,7 +25,7 @@ const pastEvents = [
     title: "Imagine RIT",
     category: "Innovation Festival",
     year: 2026,
-    image: imagine,
+    image: imagine2026,
     description:
       "Presented our project at the Creativity and Innovation Festival.",
   },
@@ -32,7 +34,7 @@ const pastEvents = [
     title: "Imagine RIT",
     category: "Innovation Festival",
     year: 2025,
-    image: imagine,
+    image: imagine2025,
     description: "Bringing Caption Glasses to the RIT community.",
   },
 ];

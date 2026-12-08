@@ -22,7 +22,6 @@ function App() {
         <Route path="/Events" element={<Events />} />
         <Route path="/Project" element={<Project />} />
         <Route path="/Team" element={<Team />} />
-
         <Route path="*" element={<h1>404: Page Not Found</h1>} />
       </Routes>
 

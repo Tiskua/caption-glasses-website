@@ -64,8 +64,13 @@ export const demoScenarios: DemoScenario[] = [
     image: environment,
     frames: [
       {
+        text: "*Doorbell Ringing*",
+        // sound: "Doorbell ringing",
+        duration: 1500,
+      },
+      {
         text: "Can you grab the door?",
-        sound: "Doorbell ringing",
+        // sound: "Doorbell ringing",
         duration: 3000,
       },
       {

@@ -7,18 +7,18 @@ import Section from "../components/Section/Section";
 
 import TeamMemberCard from "../components/TeamMemberCard/TeamMemberCard";
 
-import AccentBars from "../components/AccentBars";
+import AccentBars from "../components/AccentBars/AccentBars";
 import GlassesPreview from "../components/GlassesPreview";
-import ProjectBanner from "../components/ProjectBanner";
+import ProjectBanner from "../components/ProjectBanner/ProjectBanner";
 
 import { benefits, steps } from "../data/homeData";
-import { teamMembers } from "../data/teamData";
+import { teamLeadMembers } from "../data/teamData";
 
 import { FiArrowUpRight } from "react-icons/fi";
 import CaptionDemo from "../components/CaptionDemo/CaptionDemo";
 import CornerMarkers from "../components/CornerMarker/CornerMarker";
 import SectionHeader from "../components/Section/SectionHeader";
-import styles from "../styles/HomePage.module.css";
+import styles from "../styles/pages/HomePage.module.css";
 
 export default function Home() {
   return (
@@ -114,8 +114,8 @@ export default function Home() {
               preserveAspectRatio="none"
               aria-hidden="true"
             >
-              <polyline points="0,66 22,33 40,33" />
-              <polyline points="74,99 86,99 100,75" />
+              <polyline points="0,79 37,0 55,0" />
+              <polyline points="0,79 20,100 38,100" />
             </svg>
           </div>
         </div>
@@ -180,7 +180,7 @@ export default function Home() {
         />
 
         <div className={styles.teamGrid}>
-          {teamMembers.map((member) => (
+          {teamLeadMembers.map((member) => (
             <TeamMemberCard key={member.name} {...member} />
           ))}
           <NavLink to="/Team" className={styles.team_cta}>

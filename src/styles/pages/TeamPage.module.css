@@ -1,0 +1,43 @@
+.hero {
+  padding-block: 60px;
+}
+
+.heroHeader {
+  --section-title-size: clamp(3rem, 7vw, 6.25rem);
+  --section-description-size: clamp(1rem, 2vw, 1.5rem);
+  --section-description-width: 65ch;
+  --section-label-size: 1.2rem;
+
+  align-items: center;
+  text-align: center;
+}
+
+.leadershipGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.contributorGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 1000px) {
+  .leadershipGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .contributorGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .contributorGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

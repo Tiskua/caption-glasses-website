@@ -1,6 +1,6 @@
 import { FiArrowRight } from "react-icons/fi";
 import { Link } from "react-router";
-import styles from "../styles/ProjectBanner.module.css";
+import styles from "./ProjectBanner.module.css";
 
 export default function ProjectBanner() {
   return (

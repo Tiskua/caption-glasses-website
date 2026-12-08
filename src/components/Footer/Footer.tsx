@@ -3,7 +3,7 @@ import { FiArrowUpRight } from "react-icons/fi";
 import { NavLink } from "react-router";
 
 import logo from "../../assets/logo.png";
-import AccentBars from "../AccentBars";
+import AccentBars from "../AccentBars/AccentBars";
 import styles from "./Footer.module.css";
 
 export default function Footer() {

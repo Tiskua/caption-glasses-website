@@ -1,4 +1,4 @@
-import styles from "../styles/AccentBars.module.css";
+import styles from "./AccentBars.module.css";
 
 interface AccentBarsProps {
   count?: number;

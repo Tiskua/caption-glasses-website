@@ -5,6 +5,8 @@ interface TeamMemberCardProps {
   role: string;
   image: string;
   className?: string;
+  lead?: boolean;
+  description?: string;
 }
 
 export default function TeamMemberCard({
@@ -12,17 +14,23 @@ export default function TeamMemberCard({
   role,
   image,
   className = "",
+  lead = false,
+  description,
 }: TeamMemberCardProps) {
-  if (name == "CTA") {
-  }
   return (
-    <article className={`${styles.card} ${className}`}>
-      <img src={image} alt="" className={styles.image} loading="lazy" />
+    <article
+      className={`${styles.card} ${lead ? styles.leadCard : ""} ${className}`}
+    >
+      <img src={image} alt={name} className={styles.image} loading="lazy" />
 
       <div className={styles.content}>
         <h3 className={styles.name}>{name}</h3>
 
         <p className={styles.role}>{role}</p>
+
+        {lead && description && (
+          <p className={styles.description}>{description}</p>
+        )}
       </div>
     </article>
   );

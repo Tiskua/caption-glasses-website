@@ -9,7 +9,7 @@ import GlassesDiagram from "../components/GlassesDiagram/GlassesDiagram";
 import Section from "../components/Section/Section";
 import SectionHeader from "../components/Section/SectionHeader";
 import SystemExplorer from "../components/SystemExplorer/SystemExplorer";
-import styles from "../styles/ProjectPage.module.css";
+import styles from "../styles/pages/ProjectPage.module.css";
 
 const architecture = [
   {
